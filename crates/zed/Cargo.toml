@@ -35,6 +35,8 @@ visual-tests = [
     "dep:tempfile",
     "dep:action_log",
     "dep:agent_servers",
+    "dep:agent_ui",
+    "dep:sidebar",
     "dep:env_logger",
     "workspace/test-support",
     "project/test-support",
@@ -64,7 +66,6 @@ required-features = ["visual-tests"]
 
 [dependencies]
 acp_thread.workspace = true
-acp_tools.workspace = true
 action_log = { workspace = true, optional = true }
 activity_indicator.workspace = true
 agent-client-protocol.workspace = true
@@ -72,7 +73,7 @@ agent.workspace = true
 agent_servers = { workspace = true, optional = true }
 agent_settings.workspace = true
 agent_skills.workspace = true
-agent_ui = { workspace = true, features = ["audio"] }
+agent_ui = { workspace = true, features = ["audio"], optional = true }
 anyhow.workspace = true
 askpass.workspace = true
 assets.workspace = true
@@ -195,7 +196,7 @@ session.workspace = true
 settings.workspace = true
 settings_profile_selector.workspace = true
 settings_ui.workspace = true
-sidebar.workspace = true
+sidebar = { workspace = true, optional = true }
 smol.workspace = true
 snippet_provider.workspace = true
 snippets_ui.workspace = true
@@ -279,7 +280,6 @@ terminal_view = { workspace = true, features = ["test-support"] }
 title_bar = { workspace = true, features = ["test-support"] }
 workspace = { workspace = true, features = ["test-support"] }
 image.workspace = true
-agent_ui = { workspace = true, features = ["test-support"] }
 search = { workspace = true, features = ["test-support"] }
 repl = { workspace = true, features = ["test-support"] }
 

@@ -22808,7 +22808,6 @@ name = "zed"
 version = "1.33.0"
 dependencies = [
  "acp_thread",
- "acp_tools",
  "action_log",
  "activity_indicator",
  "agent",

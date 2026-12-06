@@ -290,7 +290,6 @@ edition = "2024"
 #
 
 acp_thread = { path = "crates/acp_thread" }
-acp_tools = { path = "crates/acp_tools" }
 action_log = { path = "crates/action_log" }
 activity_indicator = { path = "crates/activity_indicator" }
 agent = { path = "crates/agent" }
